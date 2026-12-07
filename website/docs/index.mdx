@@ -9,8 +9,8 @@ description: Install prebid_mobile_sdk, initialize the Prebid SDK and show your 
 
 `prebid_mobile_sdk` brings the [Prebid Mobile SDK](https://docs.prebid.org/prebid-mobile/prebid-mobile-getting-started.html) to Flutter on Android and iOS. Prebid runs a header-bidding auction against your Prebid Server, then either renders the winning creative itself or hands the result to your ad server.
 
-:::note[Unofficial project]
-`prebid_mobile_sdk` is an independent, community-maintained wrapper around the official Prebid Mobile SDKs. It is not affiliated with, endorsed by, or maintained by Prebid.org. Report problems with the plugin in [its GitHub repository](https://github.com/thanhhaidev/prebid-mobile-flutter/issues); for Prebid Server, bidders and the native SDKs themselves, see [docs.prebid.org](https://docs.prebid.org).
+:::note[Moved to Prebid]
+`prebid_mobile_sdk` now lives in the Prebid GitHub organization at [prebid/prebid-mobile-flutter](https://github.com/prebid/prebid-mobile-flutter). This site is archived and no longer updated. Report problems with the plugin in [that repository](https://github.com/prebid/prebid-mobile-flutter/issues); for Prebid Server, bidders and the native SDKs themselves, see [docs.prebid.org](https://docs.prebid.org).
 :::
 
 The core package depends on Prebid alone. Google Ad Manager rendering, AdMob mediation and AppLovin MAX mediation live in [companion packages](/docs/integrations), so an app only bundles the ad SDKs it uses.

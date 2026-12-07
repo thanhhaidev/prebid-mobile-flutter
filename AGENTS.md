@@ -4,7 +4,7 @@
 
 ### Issue tracker
 
-Issues live in GitHub Issues (`thanhhaidev/prebid-mobile-flutter`, via the `gh` CLI). See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues (`prebid/prebid-mobile-flutter`, via the `gh` CLI). See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

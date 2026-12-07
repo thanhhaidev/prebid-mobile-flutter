@@ -1,8 +1,10 @@
 # Contributing
 
-Thanks for helping improve the Prebid Mobile Flutter plugins. This is an
-unofficial, community-maintained project; questions about Prebid Server,
-bidders or the native Prebid SDKs themselves belong to
+> **This repository is archived.** The project moved to
+> [prebid/prebid-mobile-flutter](https://github.com/prebid/prebid-mobile-flutter); contribute there.
+
+Thanks for helping improve the Prebid Mobile Flutter plugins. Questions about
+Prebid Server, bidders or the native Prebid SDKs themselves belong to
 [Prebid.org](https://docs.prebid.org).
 
 By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).

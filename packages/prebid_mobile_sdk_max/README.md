@@ -1,11 +1,8 @@
 # prebid_mobile_sdk_max
 
-> **Unofficial project.** This is an independent, community-maintained
-> Flutter wrapper around the official
-> [Prebid Mobile SDKs](https://docs.prebid.org/prebid-mobile/prebid-mobile-getting-started.html).
-> It is not affiliated with, endorsed by, or maintained by Prebid.org. Report
-> issues with this plugin in [its repository](https://github.com/thanhhaidev/prebid-mobile-flutter/issues),
-> not to Prebid.
+> **This repository is archived.** The project now lives in the Prebid GitHub
+> organization at [prebid/prebid-mobile-flutter](https://github.com/prebid/prebid-mobile-flutter).
+> Report issues and open pull requests there; this copy is read-only.
 
 AppLovin **MAX mediation** for the [`prebid_mobile_sdk`](https://pub.dev/packages/prebid_mobile_sdk) Flutter plugin, via
 Prebid's MAX adapters.

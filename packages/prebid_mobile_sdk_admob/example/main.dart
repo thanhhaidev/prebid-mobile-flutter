@@ -8,7 +8,7 @@
 // are Google's test ad units.
 //
 // The full example app is in the repository:
-// https://github.com/thanhhaidev/prebid-mobile-flutter/tree/main/example
+// https://github.com/prebid/prebid-mobile-flutter/tree/main/example
 import 'package:flutter/material.dart';
 import 'package:prebid_mobile_sdk/prebid_mobile_sdk.dart';
 import 'package:prebid_mobile_sdk_admob/prebid_mobile_sdk_admob.dart';

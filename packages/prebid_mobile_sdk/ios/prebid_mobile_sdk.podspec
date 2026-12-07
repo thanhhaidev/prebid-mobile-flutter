@@ -5,13 +5,13 @@
 Pod::Spec.new do |s|
   s.name             = 'prebid_mobile_sdk'
   s.version          = '1.1.0'
-  s.summary          = 'Unofficial Flutter plugin for the Prebid Mobile SDK.'
+  s.summary          = 'Flutter plugin for the Prebid Mobile SDK.'
   s.description      = <<-DESC
-An unofficial Flutter plugin that wraps the Prebid Mobile SDK for Android and
+A Flutter plugin that wraps the Prebid Mobile SDK for Android and
 iOS: banner, interstitial, rewarded, native, multiformat and in-stream video
 ads, targeting and privacy.
                        DESC
-  s.homepage         = 'https://github.com/thanhhaidev/prebid-mobile-flutter'
+  s.homepage         = 'https://github.com/prebid/prebid-mobile-flutter'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'thanhhaidev' => 'https://github.com/thanhhaidev' }
   s.source           = { :path => '.' }

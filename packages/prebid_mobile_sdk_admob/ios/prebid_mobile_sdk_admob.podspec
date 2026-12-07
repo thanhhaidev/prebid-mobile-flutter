@@ -5,13 +5,13 @@
 Pod::Spec.new do |s|
   s.name             = 'prebid_mobile_sdk_admob'
   s.version          = '1.1.0'
-  s.summary          = 'Unofficial Google AdMob mediation for the prebid_mobile_sdk Flutter plugin.'
+  s.summary          = 'Google AdMob mediation for the prebid_mobile_sdk Flutter plugin.'
   s.description      = <<-DESC
 Optional companion to prebid_mobile_sdk that competes Prebid demand inside the
 Google AdMob mediation waterfall using Prebid's AdMob adapters. Pulls in the
 Google Mobile Ads SDK.
                        DESC
-  s.homepage         = 'https://github.com/thanhhaidev/prebid-mobile-flutter'
+  s.homepage         = 'https://github.com/prebid/prebid-mobile-flutter'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'thanhhaidev' => 'https://github.com/thanhhaidev' }
   s.source           = { :path => '.' }

@@ -5,13 +5,13 @@
 Pod::Spec.new do |s|
   s.name             = 'prebid_mobile_sdk_max'
   s.version          = '1.1.0'
-  s.summary          = 'Unofficial AppLovin MAX mediation for the prebid_mobile_sdk Flutter plugin.'
+  s.summary          = 'AppLovin MAX mediation for the prebid_mobile_sdk Flutter plugin.'
   s.description      = <<-DESC
 Optional companion to prebid_mobile_sdk that competes Prebid demand inside the
 AppLovin MAX mediation waterfall using Prebid's MAX adapters. Pulls in the
 AppLovin MAX SDK.
                        DESC
-  s.homepage         = 'https://github.com/thanhhaidev/prebid-mobile-flutter'
+  s.homepage         = 'https://github.com/prebid/prebid-mobile-flutter'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'thanhhaidev' => 'https://github.com/thanhhaidev' }
   s.source           = { :path => '.' }

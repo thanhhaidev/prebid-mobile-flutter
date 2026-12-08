@@ -133,7 +133,7 @@ function Hero() {
       <div className={`container ${styles.heroInner}`}>
         <div>
           <Link className={styles.badge} to="/docs/compatibility">
-            Unofficial Flutter plugin <span>Prebid Mobile {core.prebidAndroid} →</span>
+            Flutter plugin <span>Prebid Mobile {core.prebidAndroid} →</span>
           </Link>
           <h1 className={styles.title}>
             Header bidding for Flutter, <em>on Android and iOS</em>
@@ -154,8 +154,9 @@ function Hero() {
             $ <code>flutter pub add prebid_mobile_sdk</code>
           </div>
           <p className={styles.disclaimer}>
-            Community project, not affiliated with or endorsed by Prebid.org. It wraps the official Prebid Mobile
-            SDKs.
+            Moved to the Prebid GitHub organization:{' '}
+            <a href="https://github.com/prebid/prebid-mobile-flutter">prebid/prebid-mobile-flutter</a>. These docs are
+            archived.
           </p>
         </div>
         <CodePanel />
@@ -182,7 +183,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title="Header bidding for Flutter"
-      description="prebid_mobile_sdk: unofficial Prebid Mobile header bidding for Flutter on Android and iOS, with Google Ad Manager, AdMob and AppLovin MAX."
+      description="prebid_mobile_sdk: Prebid Mobile header bidding for Flutter on Android and iOS, with Google Ad Manager, AdMob and AppLovin MAX."
     >
       <Hero />
       <main>

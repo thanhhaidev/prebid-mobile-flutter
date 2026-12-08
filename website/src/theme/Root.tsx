@@ -15,8 +15,8 @@ function SeoHead() {
   const pageName = home ? 'Header bidding for Flutter' : slug ? slug.replace(/\b\w/g, (letter) => letter.toUpperCase()) : 'Documentation';
   const title = `${pageName} | prebid_mobile_sdk`;
   const description = home
-    ? 'Unofficial Prebid Mobile header bidding plugin for Flutter: banner, interstitial, rewarded, native and video ads on Android and iOS, with GAM, AdMob and AppLovin MAX.'
-    : `prebid_mobile_sdk (unofficial Prebid Mobile plugin for Flutter) documentation: ${pageName.toLowerCase()}.`;
+    ? 'Prebid Mobile header bidding plugin for Flutter: banner, interstitial, rewarded, native and video ads on Android and iOS, with GAM, AdMob and AppLovin MAX.'
+    : `prebid_mobile_sdk (Prebid Mobile plugin for Flutter) documentation: ${pageName.toLowerCase()}.`;
   const url = `${siteConfig.url}${siteConfig.baseUrl}${pathname}`;
   const image = `${siteConfig.url}${siteConfig.baseUrl}img/social-card.svg`;
   const jsonLd = {

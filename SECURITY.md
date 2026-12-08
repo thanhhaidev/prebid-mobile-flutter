@@ -14,7 +14,7 @@ Security fixes are released for the latest minor version of each package.
 ## Reporting a vulnerability
 
 Please **don't** open a public issue. Report it privately through
-[GitHub's vulnerability reporting](https://github.com/thanhhaidev/prebid-mobile-flutter/security/advisories/new)
+[GitHub's vulnerability reporting](https://github.com/prebid/prebid-mobile-flutter/security/advisories/new)
 with:
 
 - the affected package and version,

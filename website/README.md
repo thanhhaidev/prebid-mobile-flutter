@@ -3,6 +3,10 @@
 The documentation site, built with [Docusaurus](https://docusaurus.io/) and
 published at <https://thanhhaidev.github.io/prebid-mobile-flutter/>.
 
+> **Archived.** The project moved to
+> [prebid/prebid-mobile-flutter](https://github.com/prebid/prebid-mobile-flutter);
+> this site stays online for releases up to 1.1.0 and is no longer updated.
+
 ## Develop
 
 Requires Node 20+.

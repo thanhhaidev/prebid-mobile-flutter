@@ -1,5 +1,10 @@
 # Releasing
 
+> **This repository is archived.** Releases are now made from
+> [prebid/prebid-mobile-flutter](https://github.com/prebid/prebid-mobile-flutter). Before the first release there,
+> point each package's pub.dev automated publishing at that repository (step 2
+> under **One-time setup**).
+
 Each package is versioned and published on its own. Publishing runs in
 GitHub Actions ([`release.yml`](.github/workflows/release.yml)) through
 [pub.dev automated publishing](https://dart.dev/tools/pub/automated-publishing),
@@ -36,7 +41,7 @@ git tag prebid_mobile_sdk-v1.0.0 && git push origin prebid_mobile_sdk-v1.0.0
 For each package on pub.dev, open **Admin → Automated publishing**:
 
 1. Enable **Publishing from GitHub Actions**.
-2. Repository: `thanhhaidev/prebid-mobile-flutter`.
+2. Repository: `prebid/prebid-mobile-flutter`.
 3. Tag pattern: the package's tag with `{{version}}` in place of the
    version, typed in full (`<package>` is not a placeholder pub.dev knows):
    `prebid_mobile_sdk-v{{version}}`, `prebid_mobile_sdk_gam-v{{version}}`,

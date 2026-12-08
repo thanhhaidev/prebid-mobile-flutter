@@ -3,7 +3,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-const repo = 'https://github.com/thanhhaidev/prebid-mobile-flutter';
+const repo = 'https://github.com/prebid/prebid-mobile-flutter';
 const readJson = <T,>(path: string): T => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8')) as T;
 
 // `docs/` describes the newest release. Earlier releases are snapshots that
@@ -30,7 +30,7 @@ const guidePages = ['', 'configuration', 'privacy', 'targeting', 'events', 'debu
 
 const config: Config = {
   title: 'prebid_mobile_sdk',
-  tagline: 'Unofficial Flutter plugin for Prebid Mobile header bidding, on Android and iOS.',
+  tagline: 'Flutter plugin for Prebid Mobile header bidding, on Android and iOS.',
   favicon: 'img/favicon.svg',
 
   // GitHub Pages project site by default; set SITE_URL/BASE_URL for other hosts.
@@ -64,8 +64,6 @@ const config: Config = {
         docs: {
           routeBasePath: 'docs',
           sidebarPath: './sidebars.ts',
-          // Snapshots of earlier releases are generated, not committed.
-          editUrl: ({version, docPath}) => (version === 'current' ? `${repo}/tree/main/website/docs/${docPath}` : undefined),
           lastVersion: 'current',
           versions: {
             current: {label: currentLabel},
@@ -94,6 +92,11 @@ const config: Config = {
   ],
 
   themeConfig: {
+    announcementBar: {
+      id: 'moved-to-prebid',
+      content: `This project moved to <a href="${repo}">prebid/prebid-mobile-flutter</a>. These docs are archived and no longer updated.`,
+      isCloseable: false,
+    },
     image: 'img/social-card.svg',
     colorMode: {defaultMode: 'light', respectPrefersColorScheme: true},
     docs: {sidebar: {hideable: false, autoCollapseCategories: false}},
@@ -162,7 +165,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: 'An independent, community-maintained project: not affiliated with, endorsed by, or maintained by Prebid.org. MIT licensed · Built with Docusaurus.',
+      copyright: 'Now maintained in the Prebid GitHub organization. MIT licensed · Built with Docusaurus.',
     },
     prism: {
       theme: prismThemes.github,

@@ -7,7 +7,7 @@
 // your MAX ad units. Replace the ad unit IDs below with yours.
 //
 // The full example app is in the repository:
-// https://github.com/thanhhaidev/prebid-mobile-flutter/tree/main/example
+// https://github.com/prebid/prebid-mobile-flutter/tree/main/example
 import 'package:flutter/material.dart';
 import 'package:prebid_mobile_sdk/prebid_mobile_sdk.dart';
 import 'package:prebid_mobile_sdk_max/prebid_mobile_sdk_max.dart';

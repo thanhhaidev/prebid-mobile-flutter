@@ -58,4 +58,4 @@ body:
     attributes:
       label: Contribution
       options:
-        - label: I'd like to open a pull request for this (see [CONTRIBUTING.md](https://github.com/thanhhaidev/prebid-mobile-flutter/blob/main/CONTRIBUTING.md)).
+        - label: I'd like to open a pull request for this (see [CONTRIBUTING.md](https://github.com/prebid/prebid-mobile-flutter/blob/main/CONTRIBUTING.md)).

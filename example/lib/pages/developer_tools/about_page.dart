@@ -9,8 +9,7 @@ class AboutPage extends StatelessWidget {
 
   static const _pluginVersion = '1.0.0';
   static const _prebidSdkVersion = '2.x'; // Prebid Mobile SDK version
-  static const _repoUrl =
-      'https://github.com/thanhhaidev/prebid-mobile-flutter';
+  static const _repoUrl = 'https://github.com/prebid/prebid-mobile-flutter';
 
   @override
   Widget build(BuildContext context) {

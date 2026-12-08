@@ -11,6 +11,7 @@ import {fileURLToPath} from 'node:url';
 
 const site = join(dirname(fileURLToPath(import.meta.url)), '..');
 const root = join(site, '..');
+// Release tags up to 1.1.0 live in the archived repository, not prebid/prebid-mobile-flutter.
 const repo = 'https://github.com/thanhhaidev/prebid-mobile-flutter';
 /** Each package's page (its file and route under /changelog) and blurb. */
 const packages = [
